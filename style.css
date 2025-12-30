@@ -54,7 +54,7 @@ body {
 }
 
 .content h1 {
-    font-size: 4rem;
+    font-size: 3rem;
 }
 
 .image img {
@@ -67,7 +67,7 @@ body {
 .btn-primary {
     width: 15vh;
     height: 5vh;
-    font-size: 1.5rem;
+    font-size: 1rem;
     background: #007bff;
     color: white;
     padding: 10px 25px;
